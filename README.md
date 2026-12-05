@@ -1,12 +1,6 @@
-# Hola, soy Jonathan 👋
- 
-Curioso, de mente inquieta y con ganas constantes de aprender. Cuando no estoy programando, suelo estar leyendo, escuchando música o metido en algún tema nuevo que me haya llamado la atención 📚🎵.
- 
----
- 
 ### 💼 Perfil profesional
  
-- 🏦 Desarrollador **Backend Java** con **3 años y medio de experiencia** en consultoría tecnológica, siempre en proyectos de **Banca digital**
+- 🏦 Desarrollador **Backend Java** con **3 años y medio de experiencia** en consultoría tecnológica en proyectos de **Banca digital**
 - 🤝 Organizado, entusiasta con los nuevos retos y acostumbrado a **trabajar en equipo**
 - 🤖 Integro la **IA** en mi día a día con GitHub Copilot y Claude Code
 - 🌱 Ahora mismo, aprendiendo **Python**
@@ -41,10 +35,3 @@ Curioso, de mente inquieta y con ganas constantes de aprender. Cuando no estoy p
 **Aprendiendo ahora**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
----
-
-### 📫 Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jonathan-marti-rubio)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathan.marti@outlook.es)
